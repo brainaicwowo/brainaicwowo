@@ -1,9 +1,6 @@
 <div align="center">
 
-![Aizen Red Teaming Banner](./banner.png)
-
-# Prathamesh Shingade
-**Cybersecurity | Red Teaming & Penetration Testing**
+![Prathamesh Shingade — Cybersecurity & Penetration Testing](./banner.png)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-brainaic--portfolio-6D28D9?style=for-the-badge)](https://brainaic-portfolio-pi.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-prathameshshingade-4C1D95?style=for-the-badge)](https://www.linkedin.com/in/prathameshshingade)
@@ -17,7 +14,7 @@
 <table>
   <tr>
     <td width="30%" align="center" valign="top">
-      <img src="./emerging.png" width="220" alt="Aizen emerging" />
+      <img src="./seal.png" width="220" alt="Aizen emerging" />
     </td>
     <td width="70%" valign="top">
       <h3>Who Am I?</h3>
@@ -76,42 +73,13 @@
       <p><strong>Tools:</strong> Burp Suite, Metasploit Framework, Nmap, SQLMap, Nikto, ffuf, Gobuster, Wireshark, Suricata, Fail2ban, YARA, Git/GitHub, VirtualBox, VS Code</p>
     </td>
     <td width="28%" align="center" valign="middle">
-      <img src="./pose.png" width="180" alt="Aizen pose" />
+      <img src="./sitting.png" width="180" alt="Aizen pose" />
     </td>
   </tr>
 </table>
 
 ---
-
-> **Caution:** Code is never finished, it only gets better. Security is a process, not a product.
-
-<div align="right">
-  <img src="./sword.png" width="150" alt="Kyoka Suigetsu" />
-</div>
-
----
-
 ### Labs &amp; Certifications
 
 * **TryHackMe:** Top 8% ranking, Silver league, 16-day best streak, 561 learning activity events in the past year (active since Oct 2024)
 * **Certifications:** Foundations of Cybersecurity — Google (Coursera, Nov 2025) · **RHCSA** (in progress) · **CEH** (planned)
-
-<details>
-  <summary>Extra Aizen Character Gallery (render, seal, sitting, pfp)</summary>
-  <br/>
-  <img src="./rebder.png" width="140" alt="Render" />
-  <img src="./seal.png" width="140" alt="Seal" />
-  <img src="./sitting.png" width="140" alt="Sitting" />
-  <img src="./pfp.png" width="140" alt="PFP" />
-</details>
-
----
-
-### GitHub Metrics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=brainaicwowo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D0914&title_color=A855F7&icon_color=C084FC)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=brainaicwowo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D0914&title_color=A855F7)
-
-</div>
